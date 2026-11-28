@@ -1,5 +1,3 @@
-<img width="2560" height="1440" alt="效果图" src="https://github.com/user-attachments/assets/fb54ec8e-323b-437b-be70-23f706c5f6e5" />
-<img width="2560" height="1440" alt="效果图" src="https://github.com/user-attachments/assets/e7bd7312-5585-44e6-8e03-03ca249405fd" />
 # WfTool · 星际战甲工具箱
 
 WfTool 是一款 Windows x64 便携工具。它用 Windows 自带的 OCR 在本机读取遗物奖励和仓库截图，向 warframe.market 查询在线挂单，并在每张奖励卡上方显示参考价格。主页还可查看裂缝、仲裁、开放世界昼夜循环和钢铁侵袭。
@@ -26,6 +24,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 ## 数据来源
 
 物品目录及挂单来自 [warframe.market](https://warframe.market/)，世界状态来自 [Warframe PC 世界状态](https://content.warframe.com/dynamic/worldState.php)，轮换预测来自 [browse.wf](https://browse.wf/)。WfTool 是玩家制作的工具，浮窗通过桌面截图运行。游戏第三方软件政策见 [Warframe 官方说明](https://support.warframe.com/hc/en-us/articles/360030014351-Third-Party-Software-and-You)。
+
 <img width="2560" height="1440" alt="效果图" src="https://github.com/user-attachments/assets/9b87be76-ad6e-4647-a250-4e8cb45a0bbb" />
 <img width="1090" height="710" alt="ui1" src="https://github.com/user-attachments/assets/2ec16c4d-10bb-4bb0-97aa-3f2a90af619b" />
 <img width="1090" height="710" alt="ui2" src="https://github.com/user-attachments/assets/b6c58479-faad-4d9c-b004-48bb8baf830c" />
