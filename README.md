@@ -1,0 +1,2 @@
+# WFTool
+一个通过OCR识别文字自动显示Warframe遗物奖励价格的软件
