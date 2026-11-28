@@ -26,7 +26,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 物品目录及挂单来自 [warframe.market](https://warframe.market/)，世界状态来自 [Warframe PC 世界状态](https://content.warframe.com/dynamic/worldState.php)，轮换预测来自 [browse.wf](https://browse.wf/)。WfTool 是玩家制作的工具，浮窗通过桌面截图运行。游戏第三方软件政策见 [Warframe 官方说明](https://support.warframe.com/hc/en-us/articles/360030014351-Third-Party-Software-and-You)。
 
 <img width="2560" height="1440" alt="效果图" src="https://github.com/user-attachments/assets/9b87be76-ad6e-4647-a250-4e8cb45a0bbb" />
-<img width="1090" height="710" alt="ui1" src="https://github.com/user-attachments/assets/2ec16c4d-10bb-4bb0-97aa-3f2a90af619b" />
+<img width="1090" height="710" alt="ui1" src="https://github.com/user-attachments/assets/d65ca255-9401-41ad-81da-18c68073c008" />
 <img width="1090" height="710" alt="ui2" src="https://github.com/user-attachments/assets/b6c58479-faad-4d9c-b004-48bb8baf830c" />
 <img width="1090" height="710" alt="ui3" src="https://github.com/user-attachments/assets/84a84970-0d2a-4bb0-bb35-bd18ad5aeb4f" />
 <img width="1090" height="710" alt="ui4" src="https://github.com/user-attachments/assets/cb94a8dd-9315-4582-8be1-925e9f43b211" />
